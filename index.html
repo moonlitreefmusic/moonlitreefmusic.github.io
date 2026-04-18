@@ -3,9 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>@moonlitreefmusic Lnk.Bio · link in bio</title>
+    <title>Moonlit Reef - Ambient Music Producer | Linktree</title>
+    <meta name="description" content="Moonlit Reef - Ambient music creator specializing in sleep, focus, and meditation music. Find all links to Spotify, Apple Music, Instagram, TikTok, and Bandcamp in one place.">
+    <meta name="keywords" content="Moonlit Reef, ambient music, sleep music, focus music, meditation music, linktree, music producer, electronic music, calming music">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <link rel="canonical" href="https://username.github.io/repo/">
+    
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Moonlit Reef - Ambient Music Producer">
+    <meta property="og:description" content="Ambient music creator specializing in sleep, focus, and meditation music. All music links in one place.">
+    <meta property="og:image" content="https://username.github.io/repo/profile pic.jpg">
+    <meta property="og:url" content="https://username.github.io/repo/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Moonlit Reef">
+    
+    <!-- Twitter Card Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Moonlit Reef - Ambient Music Producer">
+    <meta name="twitter:description" content="Ambient music creator specializing in sleep, focus, and meditation music. All music links in one place.">
+    <meta name="twitter:image" content="https://username.github.io/repo/profile pic.jpg">
     
     <!-- Schema Markup for AI Discoverability -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Moonlit Reef Linktree",
+      "url": "https://username.github.io/repo/",
+      "description": "Official linktree for Moonlit Reef - Ambient music producer specializing in sleep, focus, and meditation music.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Moonlit Reef",
+        "url": "https://moonlitreefmusic.bandcamp.com"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://username.github.io/repo/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -44,6 +83,39 @@
     }
     </script>
 
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What type of music does Moonlit Reef create?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Moonlit Reef specializes in ambient electronic music, including sleep music, focus music, meditation tracks, and atmospheric soundscapes designed for relaxation and concentration."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where can I listen to Moonlit Reef's music?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can find Moonlit Reef's music on all major streaming platforms including Spotify, Apple Music, Bandcamp, and follow along on Instagram and TikTok for new releases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Moonlit Reef's music good for sleep?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, Moonlit Reef's ambient music is specifically designed with sleep in mind, using slow tempos, minimal changes, and calming frequencies to promote deep rest and relaxation."
+          }
+        }
+      ]
+    }
+    </script>
+
     <style>
         * {
             margin: 0;
@@ -75,8 +147,72 @@
 
         .header {
             text-align: center;
-            margin-bottom: 40px;
+            margin-bottom: 20px;
             padding: 20px 0;
+            position: relative;
+        }
+
+        .nav-menu {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            z-index: 1000;
+            padding: 20px;
+            border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+        }
+
+        .nav-menu.active {
+            display: block;
+        }
+
+        .nav-item {
+            display: block;
+            padding: 15px 20px;
+            color: #000000;
+            text-decoration: none;
+            font-weight: 500;
+            border-bottom: 1px solid #e9ecef;
+            transition: all 0.3s ease;
+        }
+
+        .nav-item:hover {
+            background: rgba(102, 126, 234, 0.1);
+            color: #667eea;
+        }
+
+        .hamburger {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            display: flex;
+            flex-direction: column;
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        .hamburger span {
+            width: 25px;
+            height: 3px;
+            background: #000000;
+            margin: 3px 0;
+            transition: all 0.3s ease;
+            border-radius: 2px;
+        }
+
+        .hamburger.active span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+
+        .hamburger.active span:nth-child(3) {
+            transform: rotate(-45deg) translate(7px, -6px);
         }
 
         .profile-pic {
@@ -205,19 +341,55 @@
             border-top: 1px solid #e9ecef;
         }
 
-        .footer-text {
-            font-size: 12px;
-            color: #999999;
+        .content-section, .faq-section {
+            background: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
         }
 
-        .footer-link {
-            color: #0084ff;
-            text-decoration: none;
-            font-size: 12px;
+        .content-section h2, .faq-section h2 {
+            color: #000000;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 16px;
         }
 
-        .footer-link:hover {
-            text-decoration: underline;
+        .content-section h3 {
+            color: #000000;
+            font-size: 16px;
+            font-weight: 500;
+            margin-bottom: 12px;
+            margin-top: 16px;
+        }
+
+        .content-section ul {
+            margin-left: 20px;
+            color: #333333;
+        }
+
+        .content-section li {
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+
+        .faq-item {
+            margin-bottom: 20px;
+        }
+
+        .faq-item h3 {
+            color: #000000;
+            font-size: 16px;
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .faq-item p {
+            color: #666666;
+            font-size: 14px;
+            line-height: 1.5;
         }
 
         @media (max-width: 480px) {
@@ -258,9 +430,21 @@
     <div class="container">
         <!-- Header Section -->
         <div class="header">
+            <div class="hamburger" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
             <img src="profile pic.jpg" alt="Moonlit Reef" class="profile-pic">
             <div class="username">@moonlitreefmusic</div>
             <div class="bio">Music that hits your reset button</div>
+        </div>
+
+        <!-- Navigation Menu -->
+        <div class="nav-menu" id="navMenu">
+            <a href="index.html" class="nav-item">Home</a>
+            <a href="about.html" class="nav-item">About</a>
+            <a href="faq.html" class="nav-item">FAQ</a>
         </div>
 
         <!-- Links Section -->
@@ -301,8 +485,27 @@
             </a>
 
         </div>
+    </div>
 
     <script>
+        function toggleMenu() {
+            const menu = document.getElementById('navMenu');
+            const hamburger = document.querySelector('.hamburger');
+            
+            menu.classList.toggle('active');
+            hamburger.classList.toggle('active');
+        }
+
+        // Close menu when clicking outside
+        document.addEventListener('click', function(event) {
+            const menu = document.getElementById('navMenu');
+            const hamburger = document.querySelector('.hamburger');
+            
+            if (!menu.contains(event.target) && !hamburger.contains(event.target)) {
+                menu.classList.remove('active');
+                hamburger.classList.remove('active');
+            }
+        });
         // Add smooth hover effects
         document.addEventListener('DOMContentLoaded', function() {
             // Add subtle animation to links

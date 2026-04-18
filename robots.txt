@@ -1,0 +1,18 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://username.github.io/repo/sitemap.xml
+
+# Crawl Delay
+Crawl-delay: 1
+
+# Preferred Version
+User-agent: Googlebot
+Allow: /
+
+# Block unnecessary directories
+Disallow: /_site/
+Disallow: /.git/
+Disallow: /_src/
+Disallow: /node_modules/

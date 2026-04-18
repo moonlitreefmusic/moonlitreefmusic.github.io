@@ -1,0 +1,45 @@
+# Site Configuration
+title: "Moonlit Reef - Ambient Music Producer"
+description: "Official linktree for Moonlit Reef - Ambient music creator specializing in sleep, focus, and meditation music."
+url: "https://username.github.io/repo/"
+baseurl: "/repo/"
+
+# SEO Settings
+plugins:
+  - jekyll-sitemap
+  - jekyll-seo-tag
+
+# Social Media
+twitter_username: moonlitreefmusic
+github_username: username
+
+# Build Settings
+markdown: kramdown
+highlighter: rouge
+
+# Collections
+collections:
+  pages:
+    output: true
+    permalink: /:name/
+
+# SEO Optimization
+defaults:
+  scope:
+    path: ""
+    type: pages
+  values:
+    layout: "default"
+    author: "Moonlit Reef"
+
+# Exclusions
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - .sass-cache/
+  - .jekyll-cache/
+  - gemfiles/
+  - README.md
