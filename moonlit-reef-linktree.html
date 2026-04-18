@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@moonlitreefmusic Lnk.Bio · link in bio</title>
+    
+    <!-- Schema Markup for AI Discoverability -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MusicOrganization",
+      "name": "Moonlit Reef",
+      "description": "Ambient music creator specializing in sleep, focus, and meditation music. Creating calming soundscapes for deep relaxation and enhanced concentration.",
+      "url": "https://moonlitreefmusic.bandcamp.com",
+      "logo": "https://moonlitreefmusic.bandcamp.com/logo.png",
+      "sameAs": [
+        "https://open.spotify.com/artist/6nQPO9SZNwapzpNDea0jQd?si=uZhJitCQTfWRn0jrbYCVww",
+        "https://moonlitreefmusic.bandcamp.com",
+        "https://tiktok.com/@moonlitreefmusic",
+        "https://instagram.com/moonlitreefmusic"
+      ],
+      "genre": ["Ambient Music", "Sleep Music", "Focus Music", "Meditation Music"],
+      "foundingDate": "2024",
+      "area": ["Music Creation", "Sound Design", "Audio Production", "Wellness Music"],
+      "knowsLanguage": ["English"]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MusicGroup",
+      "name": "Moonlit Reef",
+      "description": "Creator of calming ambient music for sleep, focus, and meditation. Specializing in atmospheric soundscapes that enhance relaxation and concentration.",
+      "genre": ["Ambient", "Electronic", "New Age", "Wellness"],
+      "url": "https://moonlitreefmusic.bandcamp.com",
+      "sameAs": [
+        "https://open.spotify.com/artist/6nQPO9SZNwapzpNDea0jQd?si=uZhJitCQTfWRn0jrbYCVww",
+        "https://moonlitreefmusic.bandcamp.com",
+        "https://tiktok.com/@moonlitreefmusic",
+        "https://instagram.com/moonlitreefmusic"
+      ]
+    }
+    </script>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #f093fb 25%, #ffffff 50%, #fccb90 75%, #667eea 100%);
+            background-attachment: fixed;
+            min-height: 100vh;
+            color: #000000;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 480px;
+            margin: 0 auto;
+            padding: 20px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 20px 0;
+        }
+
+        .profile-pic {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            margin-bottom: 16px;
+            border: 2px solid #e9ecef;
+            object-fit: cover;
+            display: block;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .username {
+            font-size: 24px;
+            font-weight: 600;
+            color: #000000;
+            margin-bottom: 8px;
+        }
+
+        .bio {
+            font-size: 14px;
+            color: #666666;
+            margin-bottom: 20px;
+        }
+
+        .links-section {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .link-item {
+            background: #f8f9fa;
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            padding: 16px 20px;
+            text-decoration: none;
+            color: #000000;
+            display: flex;
+            align-items: center;
+            transition: all 0.2s ease;
+            font-weight: 500;
+            font-size: 16px;
+        }
+
+        .link-item:hover {
+            background: #e9ecef;
+            border-color: #dee2e6;
+            transform: translateY(-1px);
+        }
+
+        .link-icon {
+            width: 20px;
+            height: 20px;
+            margin-right: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+        }
+
+        .icon-instagram {
+            background: linear-gradient(45deg, #405DE6, #5B51D8, #833AB4, #C13584, #E1306C, #FD1D1D, #F56040, #F77737, #FCAF45, #FFDC80);
+            border-radius: 6px;
+            color: white;
+            font-weight: bold;
+            font-size: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .icon-spotify {
+            background: #1DB954;
+            border-radius: 6px;
+            color: white;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .icon-bandcamp {
+            background: #1DA0C2;
+            border-radius: 6px;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .icon-apple {
+            background: #000000;
+            border-radius: 6px;
+            color: white;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .icon-tiktok {
+            background: #000000;
+            border-radius: 6px;
+            color: white;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .verified {
+            color: #0084ff;
+            margin-left: 4px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px 0;
+            border-top: 1px solid #e9ecef;
+        }
+
+        .footer-text {
+            font-size: 12px;
+            color: #999999;
+        }
+
+        .footer-link {
+            color: #0084ff;
+            text-decoration: none;
+            font-size: 12px;
+        }
+
+        .footer-link:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 15px;
+            }
+            
+            .username {
+                font-size: 20px;
+            }
+            
+            .bio {
+                font-size: 13px;
+            }
+            
+            .link-item {
+                padding: 14px 16px;
+                font-size: 15px;
+            }
+        }
+
+        /* Loading animation */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .container > * {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+
+        .container > *:nth-child(1) { animation-delay: 0.1s; }
+        .container > *:nth-child(2) { animation-delay: 0.2s; }
+        .container > *:nth-child(3) { animation-delay: 0.3s; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <div class="header">
+            <img src="profile pic.jpg" alt="Moonlit Reef" class="profile-pic">
+            <div class="username">@moonlitreefmusic</div>
+            <div class="bio">Music that hits your reset button</div>
+        </div>
+
+        <!-- Links Section -->
+        <div class="links-section">
+            <a href="https://moonlitreef.bandcamp.com/follow_me" target="_blank" class="link-item">
+                <div class="link-icon icon-bandcamp"> </div>
+                <span>Bandcamp</span>
+            </a>
+
+            <a href="https://open.spotify.com/playlist/4gGRG1pV1RRO0Qz1z7bvX2?si=1c64518c77fd4493" target="_blank" class="link-item">
+                <div class="link-icon icon-spotify"> </div>
+                <span>Women Of Ambient Spotify</span>
+            </a>
+
+            <a href="https://open.spotify.com/artist/6nQPO9SZNwapzpNDea0jQd?si=GuK7EKVNSWGwR3F5EyD-Hw" target="_blank" class="link-item">
+                <div class="link-icon icon-spotify"> </div>
+                <span>Relaxing Ambient Playlist Spotify</span>
+            </a>
+
+            <a href="https://open.spotify.com/artist/6nQPO9SZNwapzpNDea0jQd?si=GuK7EKVNSWGwR3F5EyD-Hw" target="_blank" class="link-item">
+                <div class="link-icon icon-spotify"> </div>
+                <span>Spotify</span>
+            </a>
+
+            <a href="https://music.apple.com/us/artist/moonlit-reef/1854938243" target="_blank" class="link-item">
+                <div class="link-icon icon-apple"> </div>
+                <span>Apple Music</span>
+            </a>
+            <a href="https://tiktok.com/@moonlitreefmusic" target="_blank" class="link-item">
+                <div class="link-icon icon-tiktok"> </div>
+                <span>TikTok @moonlitreefmusic</span>
+            </a>
+
+            <a href="https://www.instagram.com/moonlitreefmusic" target="_blank" class="link-item">
+                <div class="link-icon icon-instagram"> </div>
+                <span>Instagram @moonlitreefmusic</span>
+                <span class="verified"> </span>
+            </a>
+
+        </div>
+
+    <script>
+        // Add smooth hover effects
+        document.addEventListener('DOMContentLoaded', function() {
+            // Add subtle animation to links
+            document.querySelectorAll('.link-item').forEach((item, index) => {
+                item.style.animationDelay = `${index * 0.1}s`;
+                item.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-2px)';
+                });
+                item.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0)';
+                });
+            });
+
+            // Track link clicks (optional)
+            document.querySelectorAll('.link-item').forEach(item => {
+                item.addEventListener('click', function() {
+                    // Add click tracking if needed
+                    console.log('Link clicked:', this.href);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
